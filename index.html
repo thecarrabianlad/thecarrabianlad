@@ -542,6 +542,50 @@
       transform: scaleX(1);
     }
 
+    .hobbies {
+      padding: 60px 48px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .hobbies-inner {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .hobbies-inner .section-label {
+      justify-content: center;
+    }
+
+    .hobbies-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(28px, 3vw, 36px);
+      margin-bottom: 20px;
+    }
+
+    .hobbies-tags {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .hobby-tag {
+      font-size: 13px;
+      letter-spacing: 1px;
+      padding: 8px 18px;
+      border: 1px solid var(--border);
+      color: var(--gray);
+      border-radius: 100px;
+    }
+
+    .hobbies-text {
+      color: var(--gray);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
     .services {
       padding: 120px 48px;
       border-top: 1px solid var(--border);
@@ -757,6 +801,10 @@
 
     .p4 .project-bg {
       background: linear-gradient(135deg, #1a1500 0%, #2d2500 50%, #4a3d00 100%);
+    }
+
+    .p5 .project-bg {
+      background: linear-gradient(135deg, #0a0a1a 0%, #151530 50%, #2a1a4a 100%);
     }
 
     .project-wide {
@@ -980,11 +1028,10 @@
       <h1 class="hero-title">
         Creative<br>
         <span>Developer</span>
-        &amp; Designer
       </h1>
       <p class="hero-desc">
-        Crafting digital experiences through code, motion &amp; design.
-        Web Development · Video Editing · Graphic Design.
+        Crafting digital experiences through clean, thoughtful code.
+        Web Development · Software Engineering.
       </p>
       <div class="hero-actions">
         <a href="#work" class="btn-primary"><span>View Work</span></a>
@@ -1007,13 +1054,13 @@
         <div class="section-label reveal">About Me</div>
         <h2 class="about-title reveal reveal-delay-1">Building with <em>purpose</em> and raw passion</h2>
         <p class="about-text reveal reveal-delay-2">
-          Hey — I'm a 19-year-old multidisciplinary creative blending the worlds of
-          web development, video production, and graphic design. I believe great work lives
-          at the intersection of craft and intention.
+          Hey — I'm a 19-year-old developer who loves building things for the web.
+          I believe great work lives at the intersection of clean code and real
+          problem-solving.
         </p>
         <p class="about-text reveal reveal-delay-2">
-          Whether I'm writing clean code, cutting a cinematic reel, or designing a brand identity —
-          the goal is always the same: make something worth remembering.
+          Whether I'm building a full-stack app, debugging a tricky edge case, or learning
+          a new framework — the goal is always the same: make something worth remembering.
         </p>
         <div class="stats reveal reveal-delay-3">
           <div class="stat">
@@ -1038,31 +1085,31 @@
           </div>
         </div>
         <div class="skill-item">
-          <div class="skill-header"><span>Video Editing</span><span>85%</span></div>
-          <div class="skill-bar">
-            <div class="skill-fill" style="--w:0.85"></div>
-          </div>
-        </div>
-        <div class="skill-item">
-          <div class="skill-header"><span>Graphic Design</span><span>88%</span></div>
+          <div class="skill-header"><span>JavaScript</span><span>88%</span></div>
           <div class="skill-bar">
             <div class="skill-fill" style="--w:0.88"></div>
           </div>
         </div>
         <div class="skill-item">
-          <div class="skill-header"><span>UI / UX Design</span><span>80%</span></div>
+          <div class="skill-header"><span>React</span><span>85%</span></div>
+          <div class="skill-bar">
+            <div class="skill-fill" style="--w:0.85"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-header"><span>Python</span><span>80%</span></div>
           <div class="skill-bar">
             <div class="skill-fill" style="--w:0.8"></div>
           </div>
         </div>
         <div class="skill-item">
-          <div class="skill-header"><span>Motion Graphics</span><span>75%</span></div>
+          <div class="skill-header"><span>Node.js</span><span>75%</span></div>
           <div class="skill-bar">
             <div class="skill-fill" style="--w:0.75"></div>
           </div>
         </div>
         <div class="skill-item">
-          <div class="skill-header"><span>Brand Identity</span><span>82%</span></div>
+          <div class="skill-header"><span>Git / Version Control</span><span>82%</span></div>
           <div class="skill-bar">
             <div class="skill-fill" style="--w:0.82"></div>
           </div>
@@ -1095,28 +1142,28 @@
         </div>
         <div class="service-card reveal reveal-delay-1">
           <div class="service-num">02</div>
-          <span class="service-icon">🎬</span>
-          <div class="service-name">Video Editing</div>
-          <p class="service-desc">Cinematic edits, reels, short films, and promos. I craft narratives through cuts,
-            color grading, and sound design that make people stop scrolling.</p>
+          <span class="service-icon">🖥️</span>
+          <div class="service-name">Frontend Development</div>
+          <p class="service-desc">Responsive, interactive interfaces built with modern frameworks. Pixel-tight
+            layouts backed by clean, maintainable code.</p>
           <div class="service-tags">
-            <span class="tag">Premiere Pro</span>
-            <span class="tag">After Effects</span>
-            <span class="tag">DaVinci</span>
-            <span class="tag">Color Grade</span>
+            <span class="tag">React</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">CSS</span>
+            <span class="tag">Responsive UI</span>
           </div>
         </div>
         <div class="service-card reveal reveal-delay-2">
           <div class="service-num">03</div>
-          <span class="service-icon">🎨</span>
-          <div class="service-name">Graphic Design</div>
-          <p class="service-desc">Brand identities, posters, social kits, visual systems. Design that communicates
-            clearly and looks unforgettable across every touchpoint.</p>
+          <span class="service-icon">⚙️</span>
+          <div class="service-name">Backend Development</div>
+          <p class="service-desc">APIs, databases, and server-side logic that power real applications — built to be
+            reliable, scalable, and easy to maintain.</p>
           <div class="service-tags">
-            <span class="tag">Photoshop</span>
-            <span class="tag">Illustrator</span>
-            <span class="tag">Figma</span>
-            <span class="tag">Branding</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">APIs</span>
+            <span class="tag">Databases</span>
           </div>
         </div>
       </div>
@@ -1133,7 +1180,16 @@
         <a href="#contact" class="btn-ghost" style="color:var(--gray)">All Projects</a>
       </div>
       <div class="projects-grid">
-        <div class="project-card p1 reveal">
+        <div class="project-card p5 project-wide reveal">
+          <div class="project-bg"></div>
+          <div class="project-overlay"></div>
+          <div class="project-info">
+            <div class="project-type">Web Development</div>
+            <div class="project-name">Aether</div>
+            <div class="project-arrow">↗</div>
+          </div>
+        </div>
+        <div class="project-card p1 reveal reveal-delay-1">
           <div class="project-bg"></div>
           <div class="project-overlay"></div>
           <div class="project-info">
@@ -1142,34 +1198,29 @@
             <div class="project-arrow">↗</div>
           </div>
         </div>
-        <div class="project-card p2 reveal reveal-delay-1">
+        <div class="project-card p4 reveal reveal-delay-2">
           <div class="project-bg"></div>
           <div class="project-overlay"></div>
           <div class="project-info">
-            <div class="project-type">Graphic Design</div>
-            <div class="project-name">Latest Designs</div>
-            <div class="project-arrow">↗</div>
-          </div>
-        </div>
-        <div class="project-card p3 project-wide reveal reveal-delay-2">
-          <div class="project-bg"></div>
-          <div class="project-overlay"></div>
-          <div class="project-info">
-            <div class="project-type">Video Editing</div>
-            <div class="project-name">Latest video gallery</div>
-            <div class="project-arrow">↗</div>
-          </div>
-        </div>
-        <div class="project-card p4 reveal reveal-delay-3">
-          <div class="project-bg"></div>
-          <div class="project-overlay"></div>
-          <div class="project-info">
-            <div class="project-type">Web + Design</div>
+            <div class="project-type">Web Development</div>
             <div class="project-name">Studio Portfolio</div>
             <div class="project-arrow">↗</div>
           </div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="hobbies" id="hobbies">
+    <div class="hobbies-inner">
+      <div class="section-label reveal">Outside of Code</div>
+      <h2 class="hobbies-title reveal">Hobbies</h2>
+      <div class="hobbies-tags reveal">
+        <span class="hobby-tag">🎬 Video Editing</span>
+        <span class="hobby-tag">🎨 Graphic Design</span>
+      </div>
+      <p class="hobbies-text reveal">Just for fun on the side — cutting reels and playing around with design in my
+        free time.</p>
     </div>
   </section>
 
@@ -1226,7 +1277,7 @@
     window.addEventListener('scroll', () => {
       document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
     });
-    const items = ['Web Development', 'Video Editing', 'Graphic Design', 'UI/UX Design', 'Motion Graphics', 'Brand Identity', 'React Developer', 'Creative Studio'];
+    const items = ['Web Development', 'JavaScript', 'React', 'Python', 'Node.js', 'Full-Stack Developer', 'Problem Solver', 'Creative Studio'];
     const track = document.getElementById('marqueeTrack');
     const full = [...items, ...items, ...items].map(t => `<div class="marquee-item">${t}</div>`).join('');
     track.innerHTML = full;
@@ -1258,9 +1309,8 @@
     // Define the URL mappings for each section class
     const sectionUrls = {
       p1: "/thecarrabianlad/p1.html",
-      p2: "/thecarrabianlad/p2.html",
-      p3: "/thecarrabianlad/p3.html",
       p4: "/thecarrabianlad/p4.html",
+      p5: "/thecarrabianlad/aether.html",
     };
 
     // Add click listeners to all matching sections
