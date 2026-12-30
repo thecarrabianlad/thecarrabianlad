@@ -10,7 +10,7 @@
 <img src="https://img.shields.io/badge/PORTFOLIO-161B22?style=for-the-badge&logo=google-chrome&logoColor=58A6FF"/>
 </a>
 &nbsp;
-<a href="https://github.com/thecarrabianlad">
+<a href="https://sarthak-narula-developer.vercel.app">
 <img src="https://img.shields.io/badge/GITHUB-161B22?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
 </a>
 &nbsp;
